@@ -25,9 +25,35 @@ as
 ##  Start the application server
 Open a terminal and change directory to “SSR-oauth2-example-master”. Start the application server using following command from the terminal. 
 
-		´node server`	
+`node server`
 
 The last line of the output should be following.
 Server listen in port 9090. Connect to localhost
+
+Now the application server is ready for OAuth based authentication process.
+
+## Get Token for query
+In this step, one will get the OAuth access token, which will be later used for  
+getting open data from the SSRP.
+
+Open a browser and type http://localhost:9090 and Click “Log in with SSRP   
+Account” button. After successful authentication one will get the OAuth access    
+token. Output should look like this:
+`Successfully authenticated. 
+Your oauth access_token: oseNoVJooyFACMpSBRoQwVkvBBFBQb
+`
+Now one have to use the text `oseNoVJooyFACMpSBRoQwVkvBBFBQb` from the above line as OAuth access token for querying SSiO for sensor data in the next step.
+
+## Query for sensor data
+or this step, we are going two use two environmental sensors named, 
+EnvironmentalSensor_S2 and EnvironmentalSensor_S3. Both this sensors measure 
+the amount of N02, PM10, and PM2.5 in the air. One is going to query the SSRP to 
+get the last measured values of the above-mentioned data using the OAuth access token received in the previous step.  
+
+One can query SSRP using the “Restlet Client” chrome extension or curl command from terminal.
+
+
+
+
 
 
