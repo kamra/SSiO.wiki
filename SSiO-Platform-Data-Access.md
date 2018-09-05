@@ -13,9 +13,14 @@ In this step, one will configure the application server, which will be used in O
 Rename the "config.js.template" in the “SSR-oauth2-example-master” folder as  
 config.js.  Open the config.js file with your favorite text editor and edit the following lines.
 
-`   config.idmURL = ''; 
+`   config.idmURL = '';
     config.client_id = '';
     config.client_secret = '';
+`
+as 
+`   config.idmURL = 'http://130.240.134.128:9000';
+    config.client_id = '21ee5a0d7e064ab6aeec39c3cba06314';
+    config.client_secret = 'd4c27360e81143d7bfb12201434441ed';
 `
 
 
