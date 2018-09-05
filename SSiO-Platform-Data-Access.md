@@ -7,3 +7,15 @@ Open a terminal and navigate to the extracted folder, named “SSR-oauth2-exampl
 
 `npm install`
 
+## Configure the application server
+In this step, one will configure the application server, which will be used in OAuth-based authentication process.
+
+Rename the "config.js.template" in the “SSR-oauth2-example-master” folder as  
+config.js.  Open the config.js file with your favorite text editor and edit the following lines.
+
+`   config.idmURL = ''; 
+    config.client_id = '';
+    config.client_secret = '';
+`
+
+
