@@ -25,9 +25,7 @@ as
 ##  Start the application server
 Open a terminal and change directory to “SSR-oauth2-example-master”. Start the application server using following command from the terminal. 
 
-		`
-node server
-`	
+		´node server`	
 
 The last line of the output should be following.
 Server listen in port 9090. Connect to localhost
