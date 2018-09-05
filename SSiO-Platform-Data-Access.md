@@ -50,9 +50,52 @@ EnvironmentalSensor_S2 and EnvironmentalSensor_S3. Both this sensors measure
 the amount of N02, PM10, and PM2.5 in the air. One is going to query the SSRP to 
 get the last measured values of the above-mentioned data using the OAuth access token received in the previous step.  
 
-One can query SSRP using the “Restlet Client” chrome extension or curl command from terminal.
+One can query SSRP using the “Restlet Client” chrome extension or curl command from terminal.,
+![Rsponse](https://github.com/kamra/SSiO/blob/master/request.jpg?raw=true)
+
+In the above picture, fill up the blue bubbles according the following.
+
+Blue Bubble 1: Select POST.
+Blue Bubble 2: Schema http://130.240.134.128:3000/v1/queryContext .
+Blue Bubble 3: Put Content-Type.
+Blue Bubble 4: Put application/json.
+Blue Bubble 5: Put X-Auth-Token. (click the “Add header” button to add more)
+Blue Bubble 6: Put OAuth token from the previous step.
+Blue Bubble 7:  Put the following text 
+{"entities": [
+{"id": "EnvironmentalSensor_S2",
+   			  "type": "sensor",
+   			 "isPattern": false}]
+ }
 
 
+After filling up the fields click send button. The output should be following. Inside the 
+body box under attributes the measurement of N02, PM10, PM2.5 are shown.
+
+![Response](https://github.com/kamra/SSiO/blob/master/response.jpg?raw=true)
+
+Curl command will be used to query the SSRP platform for the data from sensor 
+EnvironmentalSensor_S2 and EnvironmentalSensor_S2. 
+
+Curl Command for getting the data of EnvironmentalSensor_S2 is given below. 
+Before using the following command change the bold text with the OAuth access token one has received in previous step. 
+
+`curl -i \
+     -H "Content-Type: application/json" \
+     -H "X-Auth-Token: oseNoVJooyFACMpSBRoQwVkvBBFBQb" \
+     -X POST -d '{"entities": [{"id": "EnvironmentalSensor_S2","type": "sensor","isPattern": false}]} ' \
+     http://130.240.134.128:3000/v1/queryContext
+
+`
+Curl Command for getting the data of EnvironmentalSensor_S3 is given below. 
+Before using the following command change the bold text with the OAuth access token one has received in the previous step.
+
+`curl -i \
+     -H "Content-Type: application/json" \
+     -H "X-Auth-Token: oseNoVJooyFACMpSBRoQwVkvBBFBQb" \
+     -X POST -d '{"entities": [{"id": "EnvironmentalSensor_S3","type": "sensor","isPattern": false}]} ' \
+    http://130.240.134.128:3000/v1/queryContext
+` 
 
 
 
