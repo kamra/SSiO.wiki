@@ -16,5 +16,10 @@ https://nexus.lab.fiware.org/service/rest/repository/browse/el/7/x86_64/release/
 he default one worked ok today !
 
 
+Install mongodb on ebs
+
+
+
+
 
 
