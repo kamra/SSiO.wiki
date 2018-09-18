@@ -22,4 +22,18 @@ Install mongodb on ebs
 
 
 
-
+curl ec2-18-184-8-126.eu-central-1.compute.amazonaws.com:1026/v2/entities -s -S --header 'Content-Type: application/json' \
+    -X POST -d @- <<EOF
+{
+  "id": "1",
+  "type": "Person",
+  "features": {
+    "value": 183,
+    "type": "height"
+  },
+  "qualifications": {
+    "value": "Ph.D.",
+    "type": "degree"
+  }
+}
+EOF
