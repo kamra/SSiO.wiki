@@ -1,10 +1,10 @@
-Welcome to the SSiO wiki!
+**Welcome to the SSiO wiki!**
 
-Links:
+**Links:**
 1. [An example service for sensor and sensor data visualization](http://130.240.134.130:8050/)
 2. SSiO Tutorial: [A service to access data from SSiO platform](https://github.com/kamra/SSiO/wiki/SSiO-Platform-Data-Access)
 
-References:
+**References:**
 1. FIWARE step-by-step guide, https://fiware-tutorials.readthedocs.io/en/latest/index.html [ONLINE], Access date: 04 Sept. 2018.  
 2. Orion broker admin guide, https://github.com/telefonicaid/fiware-orion/tree/master/doc/manuals/admin [ONLINE], Access date: 18 Sept. 2018.  
 3. MongoDB installation guide, https://aws-labs.com/install-mongodb-centos-7/, [ONLINE], Access date: 18 Sept. 2018.  
