@@ -6,4 +6,6 @@ Links:
 
 References:
 1. FIWARE step-by-step guide, https://fiware-tutorials.readthedocs.io/en/latest/index.html [ONLINE], Access date: 04 Sept. 2018.  
+2. Orion broker admin guide, https://github.com/telefonicaid/fiware-orion/tree/master/doc/manuals/admin [ONLINE], Access date: 04 Sept. 2018.  
+
 
