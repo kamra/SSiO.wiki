@@ -39,7 +39,7 @@ EOF`
 
 Consider the use case mentioned above. Let's create two cars (entities): Porche 911 and Ferrari F50. Each car or an entity has some attributes. Let's say engine displacement in cc and color. To create the entities, we use the POST verb mentioned above. Let's create the first entity: 
 
-`curl ec2-18-184-8-126.eu-central-1.compute.amazonaws.com:1026/v2/entities -s -S --HEADER 'content-type: application/json' -d @- <<EOF` 
+`curl ec2-18-184-8-126.eu-central-1.compute.amazonaws.com:1026/v2/entities -s -S --HEADER 'content-type: application/json' \ -X POST -d @- <<EOF` 
 `{
 "id": Porshe 911",
 "type": "race car",
