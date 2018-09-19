@@ -10,6 +10,7 @@
 3. Using EBS volume on Amazon EC2, https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-using-volumes.html [ONLINE], Access date: 18 Sept. 2018.  
 4. MongoDB installation guide using sources, https://docs.mongodb.com/manual/tutorial/install-mongodb-on-red-hat/#install-mongodb-community-edition, [ONLINE], Access date: 18 Sept. 2018.  
 5. MongoDB configuration across regions, https://docs.mongodb.com/ecosystem/platforms/amazon-ec2/, [ONLINE], Access date: 18 Sept. 2018.  
+6. FIWARE NGSIv2 Walkthrough, https://fiware-orion.readthedocs.io/en/develop/user/walkthrough_apiv2/index.html#starting-the-broker-for-the_tutorials, [ONLINE], Access date: 19 Sept. 2018.  
 
 
 
