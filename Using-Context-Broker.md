@@ -51,3 +51,4 @@ EOF`
 
 Note that in this example, we have an **id** "Porshe 911" and **type** "race car". To describe the _entity_, we have context _attributes_ such as "engine displacement (cc)" and "color"; these context attributes can take the values 3800 and red, respectively. 
  
+Note: No spaces and special characters are allowed in fields.
