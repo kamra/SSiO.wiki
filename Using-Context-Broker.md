@@ -28,3 +28,9 @@ EOF`
 `curl localhost:1026/<operation_url> -s -S [headers] -X DELETE`
 
 **Headers for request and response**
+
+1. **Request header **
+`curl ... --header 'Accept: application/json' ...` **(Only JSON supported?)**
+
+2.** Response header**
+`curl ... --header 'Content-Type: application/json' ...`**(Only JSON supported?)**
