@@ -37,7 +37,7 @@ EOF`
 
 ### Context Management
 
-Consider the use case mentioned above. Let's create two cars (entities): Porche 911 and Ferrari F50. Each car or an entity has some attributes. Let's say engine displacement in cc and color. To create the entities, we use the POST verb mentioned above. Let's create the first entity: 
+Consider the use case mentioned above. Let's create two cars (_entities_): Porche 911 and Ferrari F50. Each car or an _entity_ has some _attributes_ (context attributes). Let's say engine displacement in cc and color. To create the entities, we use the POST verb mentioned above. Let's create the first entity: 
 
 `curl ec2-18-184-8-126.eu-central-1.compute.amazonaws.com:1026/v2/entities -s -S --HEADER 'content-type: application/json' \ -X POST -d @- <<EOF` 
 `{
@@ -48,4 +48,6 @@ Consider the use case mentioned above. Let's create two cars (entities): Porche 
 }
 }
 EOF`
+
+Note that in this example, we have an **id** "Porshe 911" and **type** "race car". To describe the _entity_, we have context _attributes_ such as "engine displacement (cc)" and "color"; these context attributes can take the values 3800 and red, respectively. 
  
