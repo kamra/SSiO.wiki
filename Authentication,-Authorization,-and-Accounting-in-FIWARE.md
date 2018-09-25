@@ -22,7 +22,6 @@ Aim: Represent a user via tokens, and to check authentication
 * sudo apt-get install -y nodejs
 * sudo apt-get install -y build-essential
 
-
 ### Install MySQL (latest)
 * sudo apt update
 * sudo apt install mysql-server
@@ -32,11 +31,7 @@ Aim: Represent a user via tokens, and to check authentication
 * exit
 *Test of the MySQL service is running: systemctl status mysql.service. If the service is not running, try: `sudo systemctl start mysql`
 
-
-
-
-
-### Donnload and install Keyrock
+### Download and install Keyrock
 
 * cd /hdd1
 
@@ -49,9 +44,6 @@ Aim: Represent a user via tokens, and to check authentication
 
 
 ### Install MySql
-* wget https://dev.mysql.com/get/mysql80-community-release-el7-1.noarch.rpm
-* sudo rpm -ivh mysql80-community-release-el7-1.noarch.rpm
-* sudo yum install mysql-server
 
 Build and Install Keyrock
 *
