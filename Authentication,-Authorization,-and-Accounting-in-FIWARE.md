@@ -23,6 +23,17 @@ Aim: Represent a user via tokens, and to check authentication
 * sudo apt-get install -y build-essential
 
 
+### Install MySQL (latest)
+* sudo apt update
+* sudo apt install mysql-server
+* sudo mysql
+* Create a new user: `CREATE USER 'your_username'@'localhost' IDENTIFIED BY 'your_password';`
+*         GRANT ALL PRIVILEGES ON *.* TO 'sammy'@'localhost' WITH GRANT OPTION;
+* exit
+*Test of the MySQL service is running: systemctl status mysql.service. If the service is not running, try: `sudo systemctl start mysql`
+
+
+
 
 
 ### Donnload and install Keyrock
