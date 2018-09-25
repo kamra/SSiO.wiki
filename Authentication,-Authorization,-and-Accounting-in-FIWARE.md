@@ -36,13 +36,6 @@ Aim: Represent a user via tokens, and to check authentication
 * cd /hdd1
 
 
-
-
-
-
-
-
-
 ### Install MySql
 
 Build and Install Keyrock
@@ -53,5 +46,8 @@ Build and Install Keyrock
 Build dependencies
 * cd fiware-idm/
 * npm install
+
+## References
+1. MySQL Installation Guide, https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-18-04 [ONLINE], access date: 25 Sept- 2018. 
 
 
