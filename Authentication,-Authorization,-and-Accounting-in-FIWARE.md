@@ -51,6 +51,8 @@ Build dependencies
 * npm install
 
 ## References
-1. MySQL Installation Guide, https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-18-04 [ONLINE], access date: 25 Sept. 2018. 
+1. MySQL Installation Guide, https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-18-04 [ONLINE], access date: 25 Sept. 2018.
+2. Uninstall npm guide, http://amcositsupport.blogspot.com/2016/07/to-completely-uninstall-node-js-from.html, access date: 3 Oct. 2018. 
+
 
 
