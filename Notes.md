@@ -16,6 +16,7 @@ https://nexus.lab.fiware.org/service/rest/repository/browse/el/7/x86_64/release/
 he default one worked ok today !
 
 
+
 Install mongodb on ebs
 
 
@@ -37,3 +38,6 @@ curl ec2-18-184-8-126.eu-central-1.compute.amazonaws.com:1026/v2/entities -s -S 
   }
 }
 EOF
+
+
+https://stackoverflow.com/questions/48721094/how-to-install-npm-and-nodejs-on-ubuntu
