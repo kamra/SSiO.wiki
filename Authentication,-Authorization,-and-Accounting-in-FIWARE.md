@@ -1,4 +1,21 @@
 ## PEP Proxy: WILMA
+Aim: Represent a user via tokens, and to check authentication
+
+### Prepare the virtual machine instance
+* sudo mkfs -t ext4 /dev/xvdb
+* sudo mkdir /hdd1
+* sudo cp /etc/fstab /etc/fstab.orig
+* sudo vi /etc/fstab
+* In the fstab file add the line: /dev/xvdb	/hdd1	ext4	defaults,nofail	0 0
+* sudo mount -a (is no error, everything is OK!)
+
+### Install node.js 
+* sudo apt-get install gcc g++ make
+* curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
+* sudo apt-get install -y nodejs
+
+
+
 
 ## Keyrock Identity Management
 Aim: Represent a user via tokens, and to check authentication
