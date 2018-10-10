@@ -63,9 +63,21 @@ Build and Install Keyrock
 * sudo yum install python python-dev git
 * git clone https://github.com/ging/fiware-idm.git
 
-Build dependencies
+### Build dependencies
 * cd fiware-idm/
 * npm install
+
+### Configuration
+* `cp config.js.template config.js`
+* Configure database access credentials:
+`config.database = {
+    host: 'localhost',           // default: 'localhost'
+    password: 'idm',             // default: 'idm'
+    username: 'root',            // default: 'root'
+    database: 'idm',             // default: 'idm'
+    dialect: 'mysql'             // default: 'mysql'
+}`
+
 
 ## References
 1. MySQL Installation Guide, https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-18-04 [ONLINE], access date: 25 Sept. 2018.
