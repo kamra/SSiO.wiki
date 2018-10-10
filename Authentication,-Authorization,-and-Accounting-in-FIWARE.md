@@ -88,7 +88,7 @@ Build and Install Keyrock
 `sudo npm start` 
 
 ###  Test the server
-*  `forever status`
+* Edit `forever status`
 * The server listens on port 3000 and can be accessed via the Webbrowser
 
 
