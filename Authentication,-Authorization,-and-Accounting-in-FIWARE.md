@@ -77,6 +77,15 @@ Build and Install Keyrock
     database: 'idm',             // default: 'idm'
     dialect: 'mysql'             // default: 'mysql'
 }`
+* Enable HTTPS request generation
+`./generate_openssl_keys.sh`
+
+* Create database, run migrations and seeders:
+`npm run-script create_db`
+`npm run-script migrate_db`
+`npm run-script seed_db`
+
+
 
 
 ## References
