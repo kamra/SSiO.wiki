@@ -55,7 +55,6 @@ Aim: Represent a user via tokens, and to check authentication
 * cd fiware-idm/
 * npm install
 
-
 ### Install MySql
 
 Build and Install Keyrock
@@ -84,6 +83,12 @@ Build and Install Keyrock
 `npm run-script create_db`
 `npm run-script migrate_db`
 `npm run-script seed_db`
+
+###  Start KeyRock server with admin credetials
+`sudo npm start` 
+
+###  Test the server
+The server listens on port 3000 and can be accessed via the Webbrowser
 
 
 
