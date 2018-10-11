@@ -72,7 +72,7 @@ We assume that the SSRP is hosted on Amazon EC2 cloud infrastructure.
         ssl: false // Use true if the app server listens in https
 }
 
-A complete configuration file can be found here: https://github.com/kamra/SSiO/blob/master/pep_proxy_config.js
+A complete configuration file can be found here: [config.js](https://github.com/kamra/SSiO/blob/master/pep_proxy_config.js)
 
 ## References
 1. MySQL Installation Guide, https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-18-04 [ONLINE], access date: 25 Sept. 2018.
