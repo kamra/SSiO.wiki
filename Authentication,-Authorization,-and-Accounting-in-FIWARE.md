@@ -1,5 +1,5 @@
 ## PEP Proxy: WILMA
-Aim: Represent a user via tokens, and to check authentication
+The PEP Proxy is a mature generic enabler of FIWARE. PEP Proxy supports authentication and authorization of Web-based applications using OAuth2 and XACML protocols. 
 
 ### Prepare the virtual machine instance
 * sudo mkfs -t ext4 /dev/xvdb
