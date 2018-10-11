@@ -1,6 +1,12 @@
 ## PEP Proxy: WILMA
 The PEP Proxy is a mature generic enabler of FIWARE. PEP Proxy supports authentication and authorization of Web-facing applications using OAuth2 and XACML protocols. The PEP Proxy also hides the [Orion Context Broker](https://github.com/kamra/SSiO/wiki/Using-Context-Broker) from the outside world by ensuring that only authenticated and authorized people and organizations have access to the functionalities provided by the [Orion Context Broker](https://github.com/kamra/SSiO/wiki/Using-Context-Broker). 
 
+## How does it work?
+PEP proxy WILMA needs Keyrock Identity Manager. So, please ensure that it is installed first.
+
+### 1. Authentication
+This is the first step where the Web application is authenticated by the Keyrock Idm. When WILMA server starts it 
+
 ### Prepare the virtual machine instance
 * sudo mkfs -t ext4 /dev/xvdb
 * sudo mkdir /hdd1
