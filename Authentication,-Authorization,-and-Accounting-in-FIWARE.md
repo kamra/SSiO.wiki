@@ -5,7 +5,8 @@ The PEP Proxy is a mature generic enabler of FIWARE. PEP Proxy supports authenti
 PEP proxy WILMA needs Keyrock Identity Manager. So, please ensure that it is installed first.
 
 ### 1. Authentication
-This is the first step where the Web application is authenticated by the Keyrock Idm. When WILMA server starts it 
+This is the first step where the Web application is authenticated by the Keyrock Idm. When PEP Proxy server starts it authenticates itself with Keyrock Idm (see how to add PEP Proxy server).
+
 
 ### Prepare the virtual machine instance
 * sudo mkfs -t ext4 /dev/xvdb
@@ -90,13 +91,12 @@ Build and Install Keyrock
 `npm run-script migrate_db`
 `npm run-script seed_db`
 
-###  Start KeyRock server with admin credetials
+###  Start KeyRock server with admin credentials
 `sudo npm start` 
 
 ###  Test the server
 * Edit `forever status`
 * The server listens on port 3000 and can be accessed via the Webbrowser
-
 
 ## References
 1. MySQL Installation Guide, https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-18-04 [ONLINE], access date: 25 Sept. 2018.
