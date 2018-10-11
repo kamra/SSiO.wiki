@@ -86,8 +86,13 @@ Build and Install Keyrock
 ### Use Keyrock
 ![Keyrock UI](https://github.com/kamra/SSiO/blob/master/keyrock.png)
 
-The above figure shows the Keyrock GUI after the user has registred himself/herself. From this GUI, the user can register applications. 
+The above figure shows the Keyrock GUI after the user has registered himself/herself. From this GUI, the user can register applications. For example, here we register "Room Monitoring App." Each app is Internet facing and has a URL and a port number where it is hosted. Consider the figure below where we try to register our application. 
 
+As can be observed from the figure, each application is associated with OAuth2 Credentials consisting of Client ID and Client Secret. These credentials are used for authentication of the user and the app. Each application also needs to register with the PEP Proxy that manages authentication and authorization of all the requests regarding the application. The users can also consider IoT sensors. 
+
+![](https://github.com/kamra/SSiO/blob/master/keyrock_configuration.png)
+
+Once the applicatiuon is registerd with its PEP Proxy and the IoT sensors, the users can begin to store and retrieve data from the SSRP in a secure manner.
 
 ## References
 1. MySQL Installation Guide, https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-18-04 [ONLINE], access date: 25 Sept. 2018.
