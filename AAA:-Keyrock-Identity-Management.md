@@ -81,7 +81,13 @@ Build and Install Keyrock
 
 ###  Test the server
 * Edit `forever status`
-* The server listens on port 3000 and can be accessed via the Webbrowser
+* The server listens on port 3443 and can be accessed via the Webbrowser
+
+### Use Keyrock
+![Keyrock UI](https://github.com/kamra/SSiO/blob/master/keyrock.png)
+
+The above figure shows the Keyrock GUI after the user has registred himself/herself. From this GUI, the user can register applications. 
+
 
 ## References
 1. MySQL Installation Guide, https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-18-04 [ONLINE], access date: 25 Sept. 2018.
