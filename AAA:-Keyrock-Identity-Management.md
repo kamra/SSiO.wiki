@@ -3,18 +3,26 @@ Keyrock is a mature generic enabler that together with PEP Proxy provides authen
 * Users: members or owners (manage the organization)
 * Applications: acts as clients for the users. The applications use OAuth 2.0 tokens to authenticate users and themselves
 
+In this tutorial we discuss: 
 * How to register an application
 * How to manage roles and permissions
 * How to create OAuth2 token
 * How to manage organizations
 
+## Installation
+We assume that the SSRP is hosted on Amazon EC2 cloud infrastructure. 
+
 ### Prepare the virtual machine instance
-* sudo mkfs -t ext4 /dev/xvdb
-* sudo mkdir /hdd1
-* sudo cp /etc/fstab /etc/fstab.orig
-* sudo vi /etc/fstab
-* In the fstab file add the line: /dev/xvdb	/hdd1	ext4	defaults,nofail	0 0
-* sudo mount -a (is no error, everything is OK!)
+
+* Run a virual machine. We used Ubuntu 16.04 LTS (We intially tested PEP Proxy on Ubuntu 18.04.1 LTS; however, we couldn't succssfuly run Keyrock Idm due to isses with Node.js and npm)
+
+* Attach block storage and prepare, and mount it :
+ - sudo mkfs -t ext4 /dev/xvdb
+ - sudo mkdir /hdd1
+ - sudo cp /etc/fstab /etc/fstab.orig
+ - sudo vi /etc/fstab
+ - In the fstab file add the line: /dev/xvdb	/hdd1	ext4	defaults,nofail	0 0
+ - sudo mount -a (is no error, everything is OK!)
 
 ### Install node.js 
 * sudo apt-get install gcc g++ make
@@ -26,10 +34,12 @@ Keyrock is a mature generic enabler that together with PEP Proxy provides authen
 * sudo apt update
 * sudo apt install mysql-server
 * sudo mysql
-* Create a new user: `CREATE USER 'your_username'@'localhost' IDENTIFIED BY 'your_password';`
-*         GRANT ALL PRIVILEGES ON *.* TO 'sammy'@'localhost' WITH GRANT OPTION;
+* Create a new user: 
+> CREATE USER 'your_username'@'localhost' IDENTIFIED BY 'your_password';
+
+> GRANT ALL PRIVILEGES ON *.* TO 'sammy'@'localhost' WITH GRANT OPTION;
 * exit
-*Test of the MySQL service is running: systemctl status mysql.service. If the service is not running, try: `sudo systemctl start mysql`
+* Test of the MySQL service is running: systemctl status mysql.service. If the service is not running, try: `sudo systemctl start mysql`
 
 ### Download and install Keyrock
 
@@ -41,7 +51,6 @@ Keyrock is a mature generic enabler that together with PEP Proxy provides authen
 ### Install MySql
 
 Build and Install Keyrock
-*
 * sudo yum install python python-dev git
 * git clone https://github.com/ging/fiware-idm.git
 
