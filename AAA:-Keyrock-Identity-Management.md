@@ -1,5 +1,7 @@
 ## Keyrock Identity Management
-Aim: Represent a user via tokens, and to check authentication
+Keyrock is a mature generic enabler that together with PEP Proxy provides authentication and authorization to users and their applications. The main entities regarding Keyrock are as follows:
+* Users: members or owners (manage the organization)
+* Applications: acts as clients for the users. The applications use OAuth 2.0 tokens to authenticate users and themselves
 
 * How to register an application
 * How to manage roles and permissions
