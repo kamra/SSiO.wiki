@@ -92,7 +92,7 @@ As can be observed from the figure, each application is associated with OAuth2 C
 
 ![](https://github.com/kamra/SSiO/blob/master/keyrock_configuration.png)
 
-Once the applicatiuon is registerd with its PEP Proxy and the IoT sensors, the users can begin to store and retrieve data from the SSRP in a secure manner.
+Once the application is registerd with its PEP Proxy and the IoT sensors, the users can begin to store and retrieve data from the SSRP in a secure manner.
 
 ## References
 1. MySQL Installation Guide, https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-18-04 [ONLINE], access date: 25 Sept. 2018.
