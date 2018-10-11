@@ -1,0 +1,1 @@
+The SenseSmartRegion Platform developed by LTU is an IoT-based middleware platform for efficient integration of IoT devices in a smart region.  
