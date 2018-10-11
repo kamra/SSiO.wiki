@@ -20,6 +20,8 @@ This is the first step where the Web application is authenticated by the Keyrock
 > 2018-10-11 10:45:52.789  - INFO: Server - Starting PEP proxy in port 80. IdM authentication ...
 > 2018-10-11 10:45:52.846  - INFO: Server - Success authenticating PEP proxy. Proxy Auth-token:  75d0a06d-8451-4f27-8062-ac530b4d41a0
 
+![](https://github.com/kamra/SSiO/blob/master/authentication.png)
+
 The figure above shows that when the PEP Proxy receive a request from a user, it extracts an  access_token from the HTTP header (X-Auth-Token) and sends a request to the Keyrock Idm for validation. The URL of the Keyrock server is set in "idm_host" field of the config file.
 
 If the validation success, PEP Proxy will redirect the request to the backend service (Orion Broker) configured in the config file.
