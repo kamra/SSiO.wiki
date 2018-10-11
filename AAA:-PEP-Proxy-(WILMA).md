@@ -22,9 +22,17 @@ This is the first step where the Web application is authenticated by the Keyrock
 
 ![](https://github.com/kamra/SSiO/blob/master/authentication.png)
 
-The figure above shows that when the PEP Proxy receive a request from a user, it extracts an  access_token from the HTTP header (X-Auth-Token) and sends a request to the Keyrock Idm for validation. The URL of the Keyrock server is set in "idm_host" field of the config file.
+The figure above shows that when the PEP Proxy receives a request from a user, it extracts an  access_token from the HTTP header (X-Auth-Token) and sends a request to the Keyrock Idm for validation. The URL of the Keyrock server is set in "idm_host" field of the config file.
 
 If the validation success, PEP Proxy will redirect the request to the backend service (Orion Broker) configured in the config file.
+
+### 2. Authorization
+PEP Proxy only supports the authorization of an application after a user and their corresponding application is configured in the Keyrock Idm. Please ensure that first the user and his/her application is registered with Keyrock. 
+
+![](https://github.com/kamra/SSiO/blob/master/authorization.png)
+
+The figure above shows the PEP Proxy checks if the access_token included in the request corresponds to an authenticated user in Keyrock Idm. If the validation is successful the response includes the user information for that application. In this information is included the list of roles that the user has in the application. And PEP Proxy checks with 
+Keyrock whether the user has the permissions to access the resource of the request. This takes into account the HTTP verb and the path of the request.
 
 ### Prepare the virtual machine instance
 * sudo mkfs -t ext4 /dev/xvdb
