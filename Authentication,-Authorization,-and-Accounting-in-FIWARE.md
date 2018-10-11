@@ -5,7 +5,12 @@ The PEP Proxy is a mature generic enabler of FIWARE. PEP Proxy supports authenti
 PEP proxy WILMA needs Keyrock Identity Manager. So, please ensure that it is installed first.
 
 ### 1. Authentication
-This is the first step where the Web application is authenticated by the Keyrock Idm. When PEP Proxy server starts it authenticates itself with Keyrock Idm (see how to add PEP Proxy server).
+This is the first step where the Web application is authenticated by the Keyrock Idm. When PEP Proxy server starts it authenticates itself with Keyrock Idm (see how to add PEP Proxy server). The output will look like this:
+
+> 2018-10-11 10:45:52.789  - INFO: Server - Starting PEP proxy in port 80. IdM authentication ...
+> 2018-10-11 10:45:52.846  - INFO: Server - Success authenticating PEP proxy. Proxy Auth-token:  75d0a06d-8451-4f27-8062-ac530b4d41a0
+
+
 
 
 ### Prepare the virtual machine instance
