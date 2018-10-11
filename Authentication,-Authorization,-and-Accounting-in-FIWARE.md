@@ -1,5 +1,5 @@
 ## PEP Proxy: WILMA
-The PEP Proxy is a mature generic enabler of FIWARE. PEP Proxy supports authentication and authorization of Web-based applications using OAuth2 and XACML protocols. The PEP Proxy also hides the Orion Context Broker from the outside world by ensuring that only authenticated and authorized people and organizations have access to the functionalities provided by the Orion Context Broker. 
+The PEP Proxy is a mature generic enabler of FIWARE. PEP Proxy supports authentication and authorization of Web-facing applications using OAuth2 and XACML protocols. The PEP Proxy also hides the [Orion Context Broker](https://github.com/kamra/SSiO/wiki/Using-Context-Broker) from the outside world by ensuring that only authenticated and authorized people and organizations have access to the functionalities provided by the [Orion Context Broker](https://github.com/kamra/SSiO/wiki/Using-Context-Broker). 
 
 ### Prepare the virtual machine instance
 * sudo mkfs -t ext4 /dev/xvdb
