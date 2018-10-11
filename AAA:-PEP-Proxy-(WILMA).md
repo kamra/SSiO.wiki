@@ -71,7 +71,8 @@ We assume that the SSRP is hosted on Amazon EC2 cloud infrastructure.
         port: '1026',
         ssl: false // Use true if the app server listens in https
 }
- 
+
+Complete configuration file can be found here: 
 ## References
 1. MySQL Installation Guide, https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-18-04 [ONLINE], access date: 25 Sept. 2018.
 2. Uninstall npm guide, http://amcositsupport.blogspot.com/2016/07/to-completely-uninstall-node-js-from.html, access date: 3 Oct. 2018. 
