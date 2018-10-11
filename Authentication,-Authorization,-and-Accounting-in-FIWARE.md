@@ -2,6 +2,15 @@
 The PEP Proxy is a mature generic enabler of FIWARE. PEP Proxy supports authentication and authorization of Web-facing applications using OAuth2 and XACML protocols. The PEP Proxy also hides the [Orion Context Broker](https://github.com/kamra/SSiO/wiki/Using-Context-Broker) from the outside world by ensuring that only authenticated and authorized people and organizations have access to the functionalities provided by the [Orion Context Broker](https://github.com/kamra/SSiO/wiki/Using-Context-Broker). 
 
 ## How does it work?
+Let's assume that we have a Web app that will store and retrieve data from the SSRP (via Orion Context Broker). The Web app will only allow stakeholders that have the authorization to access the SSRP.  The process of authorization is handled by the PEP Proxy as follows: 
+
+1. Deploy a PEP Proxy on top of your back-end service (Orion Broker). Now the endpoint of your service is the endpoint of the PEP Proxy). The PEP Proxy will redirect the requests to the Orion Broker;
+2. Register the Web application with Keyrock Idm;
+3. With an OAuth2 library and the credentials obtained in the IdM for the application, implement an OAuth2 mechanism in your application. Thus, your users will be able to login in your application using their credentials.
+4. When a user logs in in your application, IdM will generate an OAuth2 token that represents it. You have to save this OAuth2 token to include it in the requests to your back-end service (as an HTTP header).
+5. Send all the requests to PEP proxy that forwards them to the Orion Broker, provided that the authentication token is valid. If the authentication token is not valid, an error code will be generated.
+
+
 PEP proxy WILMA needs Keyrock Identity Manager. So, please ensure that it is installed first.
 
 ### 1. Authentication
