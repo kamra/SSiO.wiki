@@ -34,21 +34,43 @@ PEP Proxy only supports the authorization of an application after a user and the
 The figure above shows the PEP Proxy checks if the access_token included in the request corresponds to an authenticated user in Keyrock Idm. If the validation is successful the response includes the user information for that application. In this information is included the list of roles that the user has in the application. And PEP Proxy checks with 
 Keyrock whether the user has the permissions to access the resource of the request. This takes into account the HTTP verb and the path of the request.
 
+## Installation
+
+We assume that the SSRP is hosted on Amazon EC2 cloud infrastructure. 
+
 ### Prepare the virtual machine instance
-* sudo mkfs -t ext4 /dev/xvdb
-* sudo mkdir /hdd1
-* sudo cp /etc/fstab /etc/fstab.orig
-* sudo vi /etc/fstab
-* In the fstab file add the line: /dev/xvdb	/hdd1	ext4	defaults,nofail	0 0
-* sudo mount -a (is no error, everything is OK!)
+* Run a virual machine. We used Ubuntu 16.04 LTS (We intially tested PEP Proxy on Ubuntu 18.04.1 LTS; however, we couldn't succssfuly run PEP Proxy due to isses with Node.js and npm)
+* Attach block storage and prepare, and mount it :
+ - sudo mkfs -t ext4 /dev/xvdb
+ - sudo mkdir /hdd1
+ - sudo cp /etc/fstab /etc/fstab.orig
+ - sudo vi /etc/fstab
+ - In the fstab file add the line: /dev/xvdb	/hdd1	ext4	defaults,nofail	0 0
+ - sudo mount -a (is no error, everything is OK!)
 
 ### Install node.js 
 * sudo apt-get install gcc g++ make
 * curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
 * sudo apt-get install -y nodejs
 
+### Build and Install PEP Proxy
+* Goto /hdd1
+* git clone https://github.com/ging/fiware-pep-proxy.git
+* cd fiware-pep-proxy/
+* npm install
+* Duplicate config.template in config.js and configure idm and app host as follows:
+  > config.idm = {
+        host: 'localhost',
+        port: 3443,
+        ssl: true
+}
 
-
+> config.app = {
+        host: '18.197.199.85', //URL or IP address of Context Broker (Orion)
+        port: '1026',
+        ssl: false // Use true if the app server listens in https
+}
+ 
 ## References
 1. MySQL Installation Guide, https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-18-04 [ONLINE], access date: 25 Sept. 2018.
 2. Uninstall npm guide, http://amcositsupport.blogspot.com/2016/07/to-completely-uninstall-node-js-from.html, access date: 3 Oct. 2018. 
