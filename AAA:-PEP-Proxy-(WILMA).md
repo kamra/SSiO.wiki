@@ -75,7 +75,13 @@ We assume that the SSRP is hosted on Amazon EC2 cloud infrastructure.
 A complete configuration file can be found here: [config.js](https://github.com/kamra/SSiO/blob/master/pep_proxy_config.js)
 
 ### Run PEP Proxy
+
 `sudo node server`
+
+When PEP Proxy server starts, the output will look like this:
+
+> 2018-10-11 10:45:52.789  - INFO: Server - Starting PEP proxy in port 80. IdM authentication ...
+> 2018-10-11 10:45:52.846  - INFO: Server - Success authenticating PEP proxy. Proxy Auth-token:  75d0a06d-8451-4f27-8062-ac530b4d41a0
 
 ## References
 1. MySQL Installation Guide, https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-18-04 [ONLINE], access date: 25 Sept. 2018.
