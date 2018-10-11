@@ -59,7 +59,8 @@ We assume that the SSRP is hosted on Amazon EC2 cloud infrastructure.
 * cd fiware-pep-proxy/
 * npm install
 * Duplicate config.template in config.js and configure idm and app host as follows:
-  > config.idm = {
+
+> config.idm = {
         host: 'localhost',
         port: 3443,
         ssl: true
