@@ -29,6 +29,7 @@ We assume that the SSRP is hosted on Amazon EC2 cloud infrastructure.
 * curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash - (Stable version, check here: https://nodejs.org/en/download/)
 * sudo apt-get install -y nodejs
 * sudo apt-get install -y build-essential
+* sudo npm install forever -g
 
 ### Install MySQL (latest)
 * sudo apt update
