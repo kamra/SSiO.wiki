@@ -78,11 +78,12 @@ Build and Install Keyrock
 `npm run-script seed_db`
 
 ###  Start KeyRock server with admin credentials
-`sudo npm start` 
+ // `sudo npm start` 
+* forever start bin/www
 
 ###  Test the server
 * Edit `forever status`
-* The server listens on port 3443 and can be accessed via the Webbrowser
+* The server listens on port 3000/3443 and can be accessed via the Webbrowser
 
 ### Use Keyrock
 ![Keyrock UI](https://github.com/kamra/SSiO/blob/master/keyrock.png)
