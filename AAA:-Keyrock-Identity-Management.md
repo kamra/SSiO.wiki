@@ -49,10 +49,9 @@ We assume that the SSRP is hosted on Amazon EC2 cloud infrastructure.
 * cd fiware-idm/
 * npm install
 
-### Install MySql
 
 Build and Install Keyrock
-* sudo yum install python python-dev git
+* sudo apt-get install python python-dev git
 * git clone https://github.com/ging/fiware-idm.git
 
 ### Build dependencies
