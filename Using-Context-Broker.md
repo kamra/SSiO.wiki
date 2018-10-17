@@ -9,7 +9,7 @@ Let's try and install Orion Context Broker
 
 * export LC_ALL=C 
 * sudo yum install make cmake gcc-c++ scons boost-devel libcurl-devel gnutls-devel libgcrypt-devel openssl-devel libuuid-devel cyrus-sasl-devel
-*sudo wget -P /etc/yum.repos.d/ https://nexus.lab.fiware.org/repository/raw/public/repositories/el/7/x86_64/fiware-release.repo
+* sudo wget -P /etc/yum.repos.d/ https://nexus.lab.fiware.org/repository/raw/public/repositories/el/7/x86_64/fiware-release.repo
 * sudo yum install contextBroker 
 * sudo /etc/init.d/contextBroker start
  
