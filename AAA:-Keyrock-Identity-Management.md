@@ -25,20 +25,22 @@ We assume that the SSRP is hosted on Amazon EC2 cloud infrastructure.
  - sudo mount -a (is no error, everything is OK!)
 
 ### Install node.js 
+* sudo apt-get update
 * sudo apt-get install gcc g++ make
 * curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash - (Stable version, check here: https://nodejs.org/en/download/)
 * sudo apt-get install -y nodejs
 * sudo apt-get install -y build-essential
+* sudo apt-get install npm
 * sudo npm install forever -g
 
 ### Install MySQL (latest)
 * sudo apt update
 * sudo apt install mysql-server
-* sudo mysql
+* sudo mysql -u <username> -p <password on the next line>
 * Create a new user: 
 > CREATE USER 'your_username'@'localhost' IDENTIFIED BY 'your_password';
 
-> GRANT ALL PRIVILEGES ON *.* TO 'sammy'@'localhost' WITH GRANT OPTION;
+> GRANT ALL PRIVILEGES ON \*.\* TO '<username>'@'localhost' WITH GRANT OPTION;
 * exit
 * Test of the MySQL service is running: systemctl status mysql.service. If the service is not running, try: `sudo systemctl start mysql`
 
