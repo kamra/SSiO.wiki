@@ -102,4 +102,8 @@ Note that in this example, we have an **id** "Porshe 911" and **type** "race car
 Note: No spaces and special characters are allowed in fields.
 
 
+Keyrock Step
 
+whereis nodejs
+ln -s [the path of nodejs] /usr/bin/node 
+sudo npm install
