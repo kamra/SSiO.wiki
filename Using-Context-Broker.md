@@ -7,12 +7,13 @@
 
 Install MongoDB
 * Create and edit the repositoy file: /etc/yum.repos.d/mongodb-org-4.0.repo
-`[mongodb-org-4.0]
-name=MongoDB Repository
-baseurl=https://repo.mongodb.org/yum/redhat/$releasever/mongodb-org/4.0/x86_64/
-gpgcheck=0
-enabled=1
-gpgkey=https://www.mongodb.org/static/pgp/server-4.0.asc`
+* Enter the following details:
+> [ mongodb-org-4.0]<br/>
+> name=MongoDB Repository<br/>
+> baseurl=https://repo.mongodb.org/yum/redhat/$releasever/mongodb-org/4.0/x86_64/<br/>
+> gpgcheck=0<br/>
+> enabled=1<br/>
+> gpgkey=https://www.mongodb.org/static/pgp/server-4.0.asc<br/>
 * sudo yum install -y mongodb-org-4.0.3 mongodb-org-server-4.0.3 mongodb-org-shell-4.0.3 mongodb-org-mongos-4.0.3 mongodb-org-tools-4.0.3
 * Change the MongoDB configuation file (/etc/mongo.cnf) to enable remote access
 * In the network interfaces tag, set the bindIP flag as: bindIp: 0.0.0.0. 
