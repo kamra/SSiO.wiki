@@ -15,14 +15,14 @@ enabled=1
 gpgkey=https://www.mongodb.org/static/pgp/server-4.0.asc`
 * sudo yum install -y mongodb-org-4.0.3 mongodb-org-server-4.0.3 mongodb-org-shell-4.0.3 mongodb-org-mongos-4.0.3 mongodb-org-tools-4.0.3
 * Change the MongoDB configuation file (/etc/mongo.cnf) to enable remote access
-* In the network interfaces tag, set the bindIP flag as: bindIp: 0.0.0.0
+* In the network interfaces tag, set the bindIP flag as: bindIp: 0.0.0.0. 
 
 Run and check the MongoDB service
 * > sudo service mongod start
 * > sudo service mongod status
-* Use netstat to verify that the MongoDB service is available to the outside world using command:
+* Use netstat to verify that the MongoDB service is available to the outside world using MongoDB service:
  > netstat -tulpn
-
+* The output should look like: 0 0.0.0.0:27017. Port 27017 is the default port used by MongoDB.
 
 Now let's try and install the Orion Context Broker
 
@@ -37,6 +37,7 @@ Run and check the  Orion Context Broker service
 * Use netstat to verify that the ContextBroker service is available to the outside world using command:
  > netstat -tulpn
 * The output should look like: 0 0.0.0.0:1026. Port 1026 is the defualt port of used by ContextBroker. You can change it in the ContextBroker configuration file: `/etc/sysconfig/contextBroker`
+
 
 
 
