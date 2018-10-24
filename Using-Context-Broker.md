@@ -14,6 +14,14 @@ gpgcheck=0
 enabled=1
 gpgkey=https://www.mongodb.org/static/pgp/server-4.0.asc`
 * sudo yum install -y mongodb-org-4.0.3 mongodb-org-server-4.0.3 mongodb-org-shell-4.0.3 mongodb-org-mongos-4.0.3 mongodb-org-tools-4.0.3
+* Change the MongoDB configuation file (/etc/mongo.cnf) to enable remote access
+* In the network interfaces tag, set the bindIP flag as: bindIp: 0.0.0.0
+
+Run and check the MongoDB service
+* sudo service mongod start
+* sudo service mongod status
+* Use netstat to verify that the MongoDB service is available to the outside world using command > sudo service mongod start
+
 
 
 Let's try and install Orion Context Broker
