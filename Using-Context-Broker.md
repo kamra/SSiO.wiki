@@ -36,7 +36,7 @@ Run and check the MongoDB service
 * >  sudo service contextBroker status or  sudo /etc/init.d/contextBroker start
 * Use netstat to verify that the ContextBroker service is available to the outside world using command:
  > netstat -tulpn
-
+* The output should look like:   0 0.0.0.0:1026. Port 1026 is the defualt port of used by ContextBroker. You can change it in the ContextBroker configuration file: `/etc/sysconfig/contextBroker`
 
 
 
