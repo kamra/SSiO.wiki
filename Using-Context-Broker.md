@@ -24,19 +24,19 @@ Run and check the MongoDB service
  > netstat -tulpn
 
 
-Now let's try and install Orion Context Broker
+Now let's try and install the Orion Context Broker
 
 * > export LC_ALL=C 
 * > sudo yum install make cmake gcc-c++ scons boost-devel libcurl-devel gnutls-devel libgcrypt-devel openssl-devel libuuid-devel cyrus-sasl-devel wget
 * > sudo wget -P /etc/yum.repos.d/ https://nexus.lab.fiware.org/repository/raw/public/repositories/el/7/x86_64/fiware-release.repo
 * > sudo yum install contextBroker
 
-Run and check the MongoDB service
+Run and check the  Orion Context Broker service
 * >  sudo service contextBroker start or sudo /etc/init.d/contextBroker start 
 * >  sudo service contextBroker status or  sudo /etc/init.d/contextBroker start
 * Use netstat to verify that the ContextBroker service is available to the outside world using command:
  > netstat -tulpn
-* The output should look like:   0 0.0.0.0:1026. Port 1026 is the defualt port of used by ContextBroker. You can change it in the ContextBroker configuration file: `/etc/sysconfig/contextBroker`
+* The output should look like: 0 0.0.0.0:1026. Port 1026 is the defualt port of used by ContextBroker. You can change it in the ContextBroker configuration file: `/etc/sysconfig/contextBroker`
 
 
 
