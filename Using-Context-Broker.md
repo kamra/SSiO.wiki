@@ -18,9 +18,10 @@ gpgkey=https://www.mongodb.org/static/pgp/server-4.0.asc`
 * In the network interfaces tag, set the bindIP flag as: bindIp: 0.0.0.0
 
 Run and check the MongoDB service
-* sudo service mongod start
-* sudo service mongod status
-* Use netstat to verify that the MongoDB service is available to the outside world using command > sudo service mongod start
+* > sudo service mongod start
+* > sudo service mongod status
+* Use netstat to verify that the MongoDB service is available to the outside world using command:
+ > sudo service mongod start
 
 
 
