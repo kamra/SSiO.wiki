@@ -15,7 +15,7 @@
 > enabled=1<br/>
 > gpgkey=https://www.mongodb.org/static/pgp/server-4.0.asc<br/>
 * sudo yum install -y mongodb-org-4.0.3 mongodb-org-server-4.0.3 mongodb-org-shell-4.0.3 mongodb-org-mongos-4.0.3 mongodb-org-tools-4.0.3
-* Change the MongoDB configuation file (/etc/mongo.conf) to enable remote access
+* Change the MongoDB configuation file (/etc/mongod.conf) to enable remote access
 * In the network interfaces tag, set the bindIP flag as: bindIp: 0.0.0.0. 
 
 ## Run and check the MongoDB service
