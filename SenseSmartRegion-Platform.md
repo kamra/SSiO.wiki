@@ -6,7 +6,7 @@ We built the SSRP based on the European Commission backed FIWARE platform and ho
 ![SenseSmartRegion Platform](https://github.com/kamra/SSiO/blob/master/SSSRP.png)
 
 Major components are as follows:
-1. [Context Broker -Orion (data management)](https://github.com/kamra/SSiO/wiki/Using-Context-Broker)
+1. [Context Broker -Orion (data management)](https://github.com/kamra/SSiO/wiki/Context-Broker)
 2. [KeyRock Identity Management (authentication and authorization)](https://github.com/kamra/SSiO/wiki/AAA:-Keyrock-Identity-Management) 
 3. [PEP Proxy -  WILMA (authentication and authorization)](https://github.com/kamra/SSiO/wiki/AAA:-PEP-Proxy-(WILMA))
 4. [Cygnus (data persistence)](https://github.com/kamra/SSiO/wiki/AAA:-PEP-Proxy-(WILMA))
