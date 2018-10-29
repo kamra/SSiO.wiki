@@ -1,6 +1,6 @@
 ## The SSiO Gateway Installation Guide
 
-Requirements: Tomact 7, Mongodb 2.6.2, Java 7
+Requirements: Tomcat Server ver. 7, MongoDB 2.6.2, Java ver. 7
 
 ## Install Java
 Run the following command from terminal:
