@@ -1,10 +1,9 @@
 **Welcome to the SSiO wiki!**
 
 **Links:**
-1. A complete tutorial on getting started with FIWARE
-130:8050/)
-2. SSiO Tutorial: [A service to access data from SSiO platform](https://github.com/kamra/SSiO/wiki/SSiO-Platform-Data-Access)
-3. [An example service for sensor and sensor data visualization](http://130.240.134.
+1. [A complete tutorial on getting started with FIWARE](https://github.com/kamra/SSiO/wiki/SenseSmartRegion-Platform)
+2. [SSiO Tutorial: A service to access data from SSiO platform](https://github.com/kamra/SSiO/wiki/SSiO-Platform-Data-Access)
+3. [An example service for sensor and sensor data visualization](http://130.240.134.130:8050) (Password protected)
 
 
 **References:**
