@@ -1,4 +1,4 @@
-## SSR Gateway Installation Guide
+## The SSiO Gateway Installation Guide
 
 Requirements: Tomact 7, Mongodb 2.6.2, Java 7
 
